@@ -8,6 +8,7 @@
 [![Citation](https://img.shields.io/badge/Cite-This%20Work-orange)](#citation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10-blue)](requirements.txt)
+[![Video](https://img.shields.io/badge/Video-YT-green)](https://youtu.be/bXSKyjz6rcQ)
 
 These scripts (adapted from [BASEPROD Scripts](https://github.com/spaceuma/baseprod/)) were used to prepare the [CAVERS dataset](https://doi.org/10.5281/zenodo.19367714). 
 The code is released under the [MIT License](LICENSE).
